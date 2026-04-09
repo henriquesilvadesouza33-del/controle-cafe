@@ -21,3 +21,5 @@ Sistema desktop desenvolvido em Python para controle de entrega de pó de café 
 
 ## 📌 Sobre o projeto
 Aplicação desenvolvida para simular o controle de distribuição de insumos em uma repartição pública, com foco em organização e praticidade.
+<img width="599" height="474" alt="image" src="https://github.com/user-attachments/assets/41d0dccd-2630-487e-87d0-595fab5207b2" />
+
